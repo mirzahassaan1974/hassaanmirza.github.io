@@ -3,397 +3,393 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hassaan Ahmed Mirza | Cybersecurity & IT Professional</title>
     
-    <title>Hassaan Ahmed Mirza | Cybersecurity & IT Professional Portfolio</title>
-    <meta name="description" content="Hassaan Ahmed Mirza is a Computer Science student at CUST specializing in cybersecurity, networking, and IT infrastructure. View academic projects in C++, SQLi, and ML.">
-    <meta name="keywords" content="Hassaan Ahmed Mirza, Cybersecurity Student, IT Support, Networking, Computer Science Portfolio, CUST University, Pakistan, C++, SQL Injection Study">
-    <meta name="author" content="Hassaan Ahmed Mirza">
+    <meta name="description" content="Portfolio of Hassaan Ahmed Mirza, a Cybersecurity & IT Specialist. Showcasing expertise in networking, system security, and C++ development.">
     <link rel="canonical" href="https://mirza-hassaan.github.io">
-
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://mirza-hassaan.github.io">
-    <meta property="og:title" content="Hassaan Ahmed Mirza | Cybersecurity & IT Portfolio">
-    <meta property="og:description" content="Computer Science student specializing in cybersecurity, networking, and IT infrastructure. Exploring secure systems and networking.">
-    <meta property="og:image" content="https://mirza-hassaan.github.io/og-image.jpg"> <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:title" content="Hassaan Ahmed Mirza | Cybersecurity & IT Portfolio">
-    <meta property="twitter:description" content="Computer Science student specializing in cybersecurity and IT infrastructure.">
-
+    
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Hassaan Ahmed Mirza",
-      "jobTitle": "Cybersecurity & IT Student",
-      "url": "https://mirza-hassaan.github.io",
-      "sameAs": [
-        "https://github.com/mirza-hassaan"
-      ],
-      "alumniOf": {
-        "@type": "CollegeOrUniversity",
-        "name": "CUST University"
-      },
-      "knowsAbout": ["Cybersecurity", "Networking", "IT Support", "C++", "SQL Injection", "Data Structures"]
+      "jobTitle": "Cybersecurity Student",
+      "knowsAbout": ["Cybersecurity", "Networking", "IT Support", "C++"]
     }
     </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <style>
         :root {
-            --bg: #020617;
-            --card: rgba(15, 23, 42, 0.7);
+            --bg: #030712;
+            --card-bg: rgba(17, 24, 39, 0.6);
             --accent: #38bdf8;
-            --text-p: #f8fafc;
+            --accent-glow: rgba(56, 189, 248, 0.4);
+            --text-p: #f1f5f9;
             --text-s: #94a3b8;
-            --border: rgba(56, 189, 248, 0.2);
-            --hover-glow: rgba(56, 189, 248, 0.15);
+            --grad: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
         }
 
         * {
-            margin: 0;
-            padding: 0;
+            margin: 0; padding: 0;
             box-sizing: border-box;
             scroll-behavior: smooth;
-            cursor: auto; 
         }
 
         body {
             font-family: 'Plus Jakarta Sans', sans-serif;
             background-color: var(--bg);
             color: var(--text-p);
-            line-height: 1.6;
+            line-height: 1.7;
             overflow-x: hidden;
         }
 
-        /* Accessibility: Improved focus states */
-        a:focus, button:focus {
-            outline: 2px solid var(--accent);
-            outline-offset: 4px;
-        }
-
-        a, button, .card, .skill-item { cursor: pointer; }
-
+        /* --- Background Effects --- */
         #particle-canvas {
             position: fixed;
             top: 0; left: 0;
             width: 100%; height: 100%;
             z-index: -1;
-            background: radial-gradient(circle at center, #0f172a 0%, #020617 100%);
+            opacity: 0.6;
         }
 
+        .noise-overlay {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: url('https://grainy-gradients.vercel.app/noise.svg');
+            opacity: 0.05;
+            pointer-events: none;
+            z-index: 100;
+        }
+
+        /* --- Navigation --- */
         nav {
             position: fixed;
             top: 0; width: 100%;
-            padding: 1.5rem 5%;
+            padding: 1.2rem 8%;
             display: flex;
             justify-content: space-between;
             align-items: center;
-            backdrop-filter: blur(20px);
+            backdrop-filter: blur(12px);
             z-index: 1000;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
         }
 
         .logo { 
             font-family: 'Space Grotesk', sans-serif; 
             font-weight: 700; 
-            color: var(--accent);
+            color: var(--text-p);
             text-decoration: none;
-            letter-spacing: 1px;
+            letter-spacing: -1px;
+            font-size: 1.4rem;
         }
 
+        .contact-btn {
+            background: var(--grad);
+            padding: 10px 24px;
+            border-radius: 50px;
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px var(--accent-glow);
+        }
+
+        .contact-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px var(--accent-glow);
+        }
+
+        /* --- Hero Section --- */
         header {
-            height: 100vh;
+            min-height: 100vh;
             display: flex;
             flex-direction: column;
             justify-content: center;
             padding: 0 10%;
+            position: relative;
         }
 
         header h1 {
             font-family: 'Space Grotesk', sans-serif;
-            font-size: clamp(3rem, 10vw, 5.5rem);
-            line-height: 1.1;
-            margin-bottom: 1.5rem;
+            font-size: clamp(3.5rem, 8vw, 6rem);
+            line-height: 1;
+            margin-bottom: 2rem;
+            font-weight: 800;
+            letter-spacing: -2px;
         }
 
-        header span { 
+        .gradient-text {
+            background: var(--grad);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        header .outline-text {
             color: transparent;
-            -webkit-text-stroke: 1.5px var(--accent);
+            -webkit-text-stroke: 1px rgba(255, 255, 255, 0.3);
         }
 
         .hero-desc {
-            font-size: 1.2rem;
+            font-size: 1.25rem;
             color: var(--text-s);
-            max-width: 650px;
-            border-left: 3px solid var(--accent);
-            padding-left: 20px;
+            max-width: 600px;
+            border-left: 2px solid var(--accent);
+            padding-left: 25px;
         }
 
-        section { padding: 100px 10%; }
+        /* --- Universal Section Styling --- */
+        section { padding: 120px 10%; }
         
         h2 {
             font-family: 'Space Grotesk', sans-serif;
-            font-size: 2.5rem;
-            margin-bottom: 3.5rem;
-            display: flex;
-            align-items: center;
-            gap: 20px;
-        }
-
-        h2::after {
-            content: "";
-            height: 1px;
-            flex-grow: 1;
-            background: linear-gradient(to right, var(--accent), transparent);
-        }
-
-        .card {
-            background: var(--card);
-            padding: 2.5rem;
-            border-radius: 20px;
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            backdrop-filter: blur(10px);
-            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            font-size: 2.8rem;
+            margin-bottom: 4rem;
             position: relative;
         }
 
-        .card:hover {
-            transform: translateY(-10px);
-            border-color: var(--accent);
-            background: rgba(15, 23, 42, 0.9);
-            box-shadow: 0 20px 40px var(--hover-glow);
+        h2::before {
+            content: "01";
+            position: absolute;
+            top: -40px; left: 0;
+            font-size: 1rem;
+            color: var(--accent);
+            font-family: 'Plus Jakarta Sans';
         }
 
-        .skills-list {
+        /* --- Card & Hover Effects --- */
+        .card {
+            background: var(--card-bg);
+            padding: 2.5rem;
+            border-radius: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(800px circle at var(--mouse-x) var(--mouse-y), rgba(56, 189, 248, 0.1), transparent 40%);
+            opacity: 0;
+            transition: opacity 0.5s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.02);
+            border-color: rgba(56, 189, 248, 0.4);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .card:hover::before { opacity: 1; }
+
+        /* --- Skills --- */
+        .skills-container {
             display: flex;
             flex-wrap: wrap;
             gap: 15px;
         }
 
-        .skill-item {
-            background: var(--card);
-            padding: 12px 24px;
-            border-radius: 12px;
-            border: 1px solid var(--border);
-            transition: 0.3s ease;
+        .skill-tag {
+            padding: 12px 28px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 100px;
+            font-weight: 600;
+            transition: 0.3s;
+            cursor: default;
         }
 
-        .skill-item:hover {
-            background: var(--accent);
-            color: var(--bg);
-            transform: scale(1.08);
-            box-shadow: 0 0 20px var(--accent);
-            font-weight: 700;
+        .skill-tag:hover {
+            background: var(--grad);
+            border-color: transparent;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(56, 189, 248, 0.2);
         }
 
+        /* --- Grid & Projects --- */
         .grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-            gap: 2rem;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
         }
 
-        .tech-tag {
+        .tech-pill {
             display: inline-block;
-            margin-top: 1rem;
-            padding: 4px 12px;
+            margin-top: 1.5rem;
+            padding: 5px 15px;
             background: rgba(56, 189, 248, 0.1);
             color: var(--accent);
             border-radius: 6px;
-            font-size: 0.8rem;
-            font-weight: 700;
+            font-size: 0.75rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
         }
 
-        .timeline-item {
+        /* --- Experience Timeline --- */
+        .exp-card {
             border-left: 2px solid var(--accent);
-            padding: 0 0 30px 30px;
+            padding-left: 40px;
             position: relative;
         }
 
-        .timeline-item::before {
+        .exp-card::after {
             content: "";
             position: absolute;
             left: -9px; top: 0;
             width: 16px; height: 16px;
             background: var(--accent);
             border-radius: 50%;
-            box-shadow: 0 0 10px var(--accent);
+            box-shadow: 0 0 20px var(--accent);
         }
 
+        /* --- Footer --- */
         footer {
-            padding: 80px 10%;
+            padding: 100px 10% 50px;
             text-align: center;
             border-top: 1px solid rgba(255, 255, 255, 0.05);
         }
 
-        .social-btn {
-            font-size: 1.8rem;
-            color: var(--text-p);
-            margin: 0 15px;
-            transition: 0.3s;
-            text-decoration: none;
+        .social-link {
+            font-size: 2rem;
+            color: var(--text-s);
+            margin: 0 20px;
+            transition: 0.4s;
         }
 
-        .social-btn:hover {
+        .social-link:hover {
             color: var(--accent);
-            transform: translateY(-5px);
-            text-shadow: 0 0 10px var(--accent);
+            transform: rotate(10deg) scale(1.2);
         }
 
         @media (max-width: 768px) {
-            header h1 { font-size: 2.8rem; }
-            section { padding: 60px 5%; }
-            nav { padding: 1rem 5%; }
+            header h1 { font-size: 3.5rem; }
+            section { padding: 80px 5%; }
+            nav { padding: 1.2rem 5%; }
         }
     </style>
 </head>
 <body>
 
-    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="noise-overlay"></div>
+    <canvas id="particle-canvas"></canvas>
 
     <nav>
-        <a href="#" class="logo" data-aos="fade-right">HA_MIRZA.DEV</a>
-        <div data-aos="fade-left">
-            <a href="mailto:mirzahassaan1974@gmail.com" class="social-btn" style="font-size: 1.1rem;" aria-label="Email Hassaan Ahmed Mirza">
-                <i class="fas fa-envelope"></i> Contact
-            </a>
-        </div>
+        <a href="#" class="logo">HA_MIRZA</a>
+        <a href="mailto:mirzahassaan1974@gmail.com" class="contact-btn">Get In Touch</a>
     </nav>
 
     <header>
         <h1 data-aos="fade-up">
-            Hassaan Ahmed Mirza <br>
-            <span>Cybersecurity & IT Professional</span>
+            <span class="gradient-text">Hassaan Ahmed</span><br>
+            <span class="outline-text">Mirza.</span>
         </h1>
-
         <p class="hero-desc" data-aos="fade-up" data-aos-delay="200">
-            <strong>Hassaan Ahmed Mirza</strong> — Computer Science student specializing in Cybersecurity, 
-            Networking, and IT Infrastructure. Currently in 5th Semester (BCS) at CUST University.
+            <strong>Cybersecurity & IT Professional</strong><br>
+            Crafting secure digital infrastructures and solving complex network challenges at CUST University.
         </p>
     </header>
 
-    <main> <section id="about" data-aos="fade-up">
-            <h2>Professional Profile</h2>
+    <main>
+        <section id="about" data-aos="fade-up">
+            <h2 style="--num: '01'">Profile</h2>
             <div class="card">
-                <p style="font-size: 1.1rem; color: var(--text-p);">
-                    I am a Computer Science student with a strong interest in cybersecurity, networking, and IT systems. 
-                    I have hands-on experience through academic projects and an IT internship where I worked on system configuration, 
-                    troubleshooting, and basic network setup. I am continuously improving my technical skills and practical understanding of secure systems.
+                <p style="font-size: 1.2rem;">
+                    I am a Computer Science student with a laser focus on **Cybersecurity and IT Systems**. 
+                    Combining academic excellence with hands-on technical support experience to build the next generation of secure networks.
                 </p>
             </div>
         </section>
 
-        <section id="education" data-aos="fade-up">
-            <h2>Education</h2>
-            <div class="timeline-item">
-                <h3>Bachelor of Computer Science (BCS)</h3>
-                <p>2025 – Present | CUST University (5th Semester)</p>
-            </div>
-            <div class="timeline-item">
-                <h3>Associate Degree Program (ADP-CS)</h3>
-                <p>2023 – 2025</p>
-            </div>
-        </section>
-
         <section id="skills" data-aos="fade-up">
-            <h2>Expertise Stack</h2>
-            <div class="skills-list">
-                <div class="skill-item">Cybersecurity Fundamentals</div>
-                <div class="skill-item">Computer Networking</div>
-                <div class="skill-item">IT Support</div>
-                <div class="skill-item">System Installation</div>
-                <div class="skill-item">IP Configuration</div>
-                <div class="skill-item">Windows & Linux</div>
-                <div class="skill-item">C++ OOP</div>
-                <div class="skill-item">HTML/CSS</div>
+            <h2 style="--num: '02'">Expertise</h2>
+            <div class="skills-container">
+                <div class="skill-tag">Cybersecurity</div>
+                <div class="skill-tag">Network Architecture</div>
+                <div class="skill-tag">IT Infrastructure</div>
+                <div class="skill-tag">Linux / Windows Server</div>
+                <div class="skill-tag">C++ Development</div>
+                <div class="skill-tag">Penetration Testing Basics</div>
+                <div class="skill-tag">SQL Database Security</div>
+                <div class="skill-tag">Hardware Troubleshooting</div>
             </div>
         </section>
 
         <section id="experience" data-aos="fade-up">
-            <h2>Experience</h2>
-            <div class="card">
-                <h3 style="color: var(--accent);">IT Intern — CUST University</h3>
-                <p><em>8-Week Professional Internship</em></p>
-                <ul style="margin-top: 1.5rem; padding-left: 20px; color: var(--text-s);">
-                    <li>Maintained and updated computer lab systems and software.</li>
-                    <li>Installed and configured operating systems and applications.</li>
-                    <li>Configured IP addresses and basic network infrastructure.</li>
-                    <li>Performed hardware troubleshooting and software maintenance.</li>
-                    <li>Provided direct technical support for campus lab environments.</li>
-                </ul>
+            <h2 style="--num: '03'">Experience</h2>
+            <div class="exp-card">
+                <h3 class="gradient-text" style="font-size: 1.8rem;">IT Intern — CUST University</h3>
+                <p style="color: var(--accent); font-weight: 600; margin-bottom: 1rem;">Professional Internship | 8 Weeks</p>
+                <div class="card">
+                    <ul style="list-style: none; color: var(--text-s);">
+                        <li><i class="fas fa-check-circle" style="color: var(--accent); margin-right: 10px;"></i> Engineered lab network configurations and IP deployments.</li>
+                        <li><i class="fas fa-check-circle" style="color: var(--accent); margin-right: 10px;"></i> Managed full-scale OS installations and software deployments.</li>
+                        <li><i class="fas fa-check-circle" style="color: var(--accent); margin-right: 10px;"></i> Resolved critical hardware and infrastructure bottlenecks.</li>
+                    </ul>
+                </div>
             </div>
         </section>
 
         <section id="projects">
-            <h2>Academic Projects</h2>
+            <h2 style="--num: '04'">Selected Work</h2>
             <div class="grid">
                 <article class="card" data-aos="zoom-in">
-                    <h3>GPA & CGPA Calculator</h3>
-                    <p>A specialized C++ tool for automated academic grade calculation.</p>
-                    <div class="tech-tag">C++</div>
+                    <h3 style="margin-bottom: 10px;">SQLi Security Study</h3>
+                    <p style="color: var(--text-s); font-size: 0.95rem;">Research on preventing SQL Injection vulnerabilities in modern E-commerce platforms.</p>
+                    <span class="tech-pill">Cybersecurity</span>
                 </article>
-                <article class="card" data-aos="zoom-in" data-aos-delay="50">
-                    <h3>Result Management System</h3>
-                    <p>Comprehensive system using OOP for school/university record keeping.</p>
-                    <div class="tech-tag">C++ / OOP</div>
-                </article>
+                
                 <article class="card" data-aos="zoom-in" data-aos-delay="100">
-                    <h3>Hospital Data Management</h3>
-                    <p>Scalable database design for hospital operations and patient history.</p>
-                    <div class="tech-tag">MongoDB</div>
+                    <h3 style="margin-bottom: 10px;">Attendance Logic</h3>
+                    <p style="color: var(--text-s); font-size: 0.95rem;">Management system optimized using Stacks and Queues data structures.</p>
+                    <span class="tech-pill">Data Structures</span>
                 </article>
-                <article class="card" data-aos="zoom-in" data-aos-delay="150">
-                    <h3>Attendance Management</h3>
-                    <p>High-efficiency system built using Stacks and Queues logic.</p>
-                    <div class="tech-tag">Data Structures</div>
-                </article>
+
                 <article class="card" data-aos="zoom-in" data-aos-delay="200">
-                    <h3>Heart Disease Prediction</h3>
-                    <p>Data analysis project focusing on medical predictive modeling.</p>
-                    <div class="tech-tag">ML Basics</div>
-                </article>
-                <article class="card" data-aos="zoom-in" data-aos-delay="250">
-                    <h3>Recycling Website</h3>
-                    <p>A responsive platform dedicated to environmental sustainability.</p>
-                    <div class="tech-tag">HTML / CSS / jQuery</div>
-                </article>
-                <article class="card" data-aos="zoom-in" data-aos-delay="300">
-                    <h3>SQLi Security Study</h3>
-                    <p>In-depth case study on protecting e-commerce sites from SQL Injection.</p>
-                    <div class="tech-tag">Cybersecurity</div>
-                </article>
-                <article class="card" data-aos="zoom-in" data-aos-delay="350">
-                    <h3>Puzzle Game Design</h3>
-                    <p>Software design project utilizing the iterative development model.</p>
-                    <div class="tech-tag">Software Engineering</div>
+                    <h3 style="margin-bottom: 10px;">Result Management</h3>
+                    <p style="color: var(--text-s); font-size: 0.95rem;">Academic record-keeping system built with Object Oriented Programming.</p>
+                    <span class="tech-pill">C++ / OOP</span>
                 </article>
             </div>
-        </section>
-
-        <section data-aos="fade-up">
-            <h2>Career Objective</h2>
-            <p style="font-size: 1.4rem; color: var(--accent); font-family: 'Space Grotesk'; font-weight: 500;">
-                "To build secure, reliable, and efficient IT systems while continuously enhancing practical and theoretical knowledge."
-            </p>
         </section>
     </main>
 
     <footer>
-        <div style="margin-bottom: 2rem;">
-            <a href="https://github.com/mirza-hassaan" class="social-btn" target="_blank" aria-label="Github Profile"><i class="fab fa-github"></i></a>
-            <a href="mailto:mirzahassaan1974@gmail.com" class="social-btn" aria-label="Email Me"><i class="fas fa-envelope"></i></a>
+        <div style="margin-bottom: 3rem;">
+            <a href="https://github.com/mirza-hassaan" class="social-link" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="mailto:mirzahassaan1974@gmail.com" class="social-link"><i class="fas fa-envelope"></i></a>
         </div>
-        <p style="color: var(--text-s);">© 2026 Hassaan Ahmed Mirza. Professional IT & Cybersecurity Portfolio.</p>
+        <p style="color: var(--text-s); font-size: 0.9rem; opacity: 0.7;">
+            &copy; 2026 Hassaan Ahmed Mirza. Built for the future of Cybersecurity.
+        </p>
     </footer>
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
         AOS.init({ duration: 1000, once: true });
 
-        // Optimized Constellation Background
+        // Interactive Card Effect
+        document.querySelectorAll('.card').forEach(card => {
+            card.onmousemove = e => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            };
+        });
+
+        // Background Particles
         const canvas = document.getElementById('particle-canvas');
         const ctx = canvas.getContext('2d');
         let particles = [];
@@ -401,62 +397,41 @@
         function init() {
             canvas.width = window.innerWidth;
             canvas.height = window.innerHeight;
+            particles = [];
+            for(let i=0; i<80; i++) particles.push(new Particle());
         }
 
         class Particle {
             constructor() {
                 this.x = Math.random() * canvas.width;
                 this.y = Math.random() * canvas.height;
-                this.speedX = Math.random() * 0.4 - 0.2;
-                this.speedY = Math.random() * 0.4 - 0.2;
+                this.vx = (Math.random() - 0.5) * 0.3;
+                this.vy = (Math.random() - 0.5) * 0.3;
+                this.size = Math.random() * 2;
             }
             update() {
-                this.x += this.speedX;
-                this.y += this.speedY;
-                if(this.x > canvas.width || this.x < 0) this.speedX *= -1;
-                if(this.y > canvas.height || this.y < 0) this.speedY *= -1;
+                this.x += this.vx;
+                this.y += this.vy;
+                if(this.x < 0 || this.x > canvas.width) this.vx *= -1;
+                if(this.y < 0 || this.y > canvas.height) this.vy *= -1;
             }
             draw() {
-                ctx.fillStyle = '#38bdf8';
+                ctx.fillStyle = 'rgba(56, 189, 248, 0.5)';
                 ctx.beginPath();
-                ctx.arc(this.x, this.y, 1, 0, Math.PI * 2);
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
                 ctx.fill();
-            }
-        }
-
-        function populate() {
-            particles = [];
-            let count = (canvas.width * canvas.height) / 18000;
-            for(let i=0; i<count; i++) particles.push(new Particle());
-        }
-
-        function connect() {
-            for(let i=0; i<particles.length; i++) {
-                for(let j=i; j<particles.length; j++) {
-                    let dist = ((particles[i].x - particles[j].x)**2 + (particles[i].y - particles[j].y)**2)**0.5;
-                    if(dist < 150) {
-                        ctx.strokeStyle = `rgba(56, 189, 248, ${1 - dist/150})`;
-                        ctx.lineWidth = 0.5;
-                        ctx.beginPath();
-                        ctx.moveTo(particles[i].x, particles[i].y);
-                        ctx.lineTo(particles[j].x, particles[j].y);
-                        ctx.stroke();
-                    }
-                }
             }
         }
 
         function animate() {
             ctx.clearRect(0,0,canvas.width, canvas.height);
             particles.forEach(p => { p.update(); p.draw(); });
-            connect();
             requestAnimationFrame(animate);
         }
 
+        window.addEventListener('resize', init);
         init();
-        populate();
         animate();
-        window.addEventListener('resize', () => { init(); populate(); });
     </script>
 </body>
 </html>
